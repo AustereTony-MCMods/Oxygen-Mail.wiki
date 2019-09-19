@@ -10,5 +10,5 @@ _This is for both server and client_
 
 [Items Blacklist](https://github.com/AustereTony-MCMods/Oxygen-Mail/wiki/Items-Blacklist)
 
-Privileges
+[Privileges](https://github.com/AustereTony-MCMods/Oxygen-Mail/wiki/Privileges)
 
