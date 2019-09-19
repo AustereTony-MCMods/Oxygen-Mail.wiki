@@ -1,4 +1,4 @@
-To configure some parameters globally, the "trade.json" configuration file is used. It will be created in the ".minecraft/confg /oxygen/" folder after the first launch of the game. The parameters of this config are synchronized with the client when connected to the server.
+To configure some parameters globally, the "mail.json" configuration file is used. It will be created in the ".minecraft/confg /oxygen/" folder after the first launch of the game. The parameters of this config are synchronized with the client when connected to the server.
 
 _The type of value specified in brackets_
 
