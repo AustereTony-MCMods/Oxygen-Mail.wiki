@@ -1,0 +1,14 @@
+The modification adds a mailing system to the game. Players can send text messages, money transfers and items to each other, as well as trade items by sending cash on delivery packages.
+
+**Supported MC versions: 1.12.2**
+
+_This is for both server and client_
+
+### Navigation
+
+Configuration
+
+Items Blacklist
+
+Privileges
+
