@@ -1,3 +1,5 @@
+***RU version: [link](https://github.com/AustereTony-MCMods/Oxygen-Mail/wiki/Home-RU)***
+
 The module adds a mailing system that allows players to send text messages to each other, money transfers and items. Cash on delivery packages are also available.
 
 _Required on server and client_
