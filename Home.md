@@ -11,6 +11,8 @@ _Required on server and client_
   - Sending items
  
   - Sending items cash on delivery
+
+Supports item blacklist: [link](https://github.com/AustereTony-MCMods/Oxygen-Core/wiki/Item-Blacklists)
   
 ### Navigation
 
