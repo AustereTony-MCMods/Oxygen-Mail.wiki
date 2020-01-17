@@ -1,73 +1,53 @@
-To configure some parameters globally, the "mail.json" configuration file is used. It will be created in the ".minecraft/confg /oxygen/" folder after the first launch of the game. The parameters of this config are synchronized with the client when connected to the server.
+# Oxygen: Mail Configuration
 
-_The type of value specified in brackets_
+General configuration information: [link](https://github.com/AustereTony-MCMods/Oxygen-Core/wiki/Configuration)
 
-**Parameters**
+File structure:
 
-"mail_save_delay_minutes" (int) -
+![](https://github.com/AustereTony-MCMods/Oxygen-Mail/blob/info/wiki/images/mail_config.png)
 
-Interval of data recording (mailboxes) in minutes. Data is recorded only when there is a change.
+Parameters:
 
-"mailbox_size" (int) -
+ Client
+ - "enable_mail_menu_key" [boolean] - enable the "open mail menu" key
 
-Mailbox size. The maximum number of letters that a player can receive from other players. System mail (returns, etc.) ignore this parameter, but increase the counter of incoming messages. This value can be overridden by the privilege system.
+ If "true", then the key binding "open mail menu" will be created and added to the control settings menu.
+ 
+ Server
+ - "mailbox_size" [int] (synchronized) - mailbox size
 
-"system_letter_expire_time_hours" (int) -
+   System mail sent using commands and returns unclaimed mail ignore mailbox capacity.
+ - "system_letter_expire_time_hours" [int] (synchronized) - the storage period of the letter sent by the system in hours
 
-The system letter storage time (sent by the system, not by the player) in hours. After this time, the mail will be deleted (during server restart). A value of "-1" means unlimited storage.
+   After this time, the server mail will be deleted when the server reboots. The value "- 1" means unlimited storage.
+ - "letter_expire_time_hours" [int] (synchronized) - the storage period of the letter sent by the player in hours
+ - "system_remittance_expire_time_hours" [int] (synchronized) - the storage period of the money transfer sent by the system in hours
+ - "remittance_expire_time_hours" [int] (synchronized) - the storage period of the money transfer sent by the player in hours
+ - "system_package_expire_time_hours" [int] (synchronized) - the storage period of the package sent by the system in hours
+ - "package_expire_time_hours" [int] (synchronized) - the storage period of the package sent by the player in hours
+ - "package_with_cod_expire_time_hours" [int] (synchronized) - the storage period of the package with cash on delivery in hours
+ - "mail_sending_cooldown_seconds" [int] - cooldown for sending mail
 
-"letter_expire_time_hours" (int) -
+   The player will not be able to send mail more often than specified in this parameter.
+ - "remittance_max_value" [long] (synchronized) - maximum amount of money transfer
 
-The storage time of the letter (sent by the player) in hours. After this time, the mail will be deleted (during server restart). A value of "-1" means unlimited storage.
+   The maximum amount that a player can send in one mail.
+ - "package_max_amount" [int] (synchronized) - the maximum number of items in the package
 
-"system_remittance_expire_time_hours" (int) -
+   The maximum number of items (stack size) that a player can send in one mail. This number is limited by the value 
+   java Short.MAX_VALUE (32767). The value "- 1" means that the maximum stack size will be used as limit.
+ - "package_with_cod_max_value" [long] (synchronized) - the maximum price of cash on delivery
 
-The storage time of the system money transfer (sent by the system, not by the player) in hours. After this time, the mail will be deleted (during server restart). A value of "-1" means unlimited storage.
+   The maximum price a player can request for package.
+ - "letter_postage_value" [long] (synchronized) - a fee for sending a letter
 
-"remittance_expire_time_hours" (int) -
+   The money value that will be charged from the player for each text message sent.
+ - "remittance_postage_percent" [int] (synchronized) - money transfer fee for sending a money transfer (percentage of the transfer amount)
 
-The storage time of the money transfer (sent by the player) in hours. After this time, the mail will be returned to the sender (during server restart). A value of "-1" means unlimited storage.
+   Percentage of the amount of the money transfer that will be charged to the player when sending the remittance.
+ - "package_postage_value" [long] (synchronized) - fee for sending a package
 
-"system_package_expire_time_hours" (int) -
+   The money value that will be charged from the player for each parcel sent (the number of items is not taken into account). This fee is also charged when sending a parcel by cash on delivery.
+ - "package_with_cod_postage_percent" [int] (synchronized) - commission for the sale of the item by cash on delivery (percentage of the price)
 
-The storage time of the system package (sent by the system, not by the player) in hours. After this time, the mail will be deleted (during server restart). A value of "-1" means unlimited storage.
-
-"package_expire_time_hours" (int) -
-
-Parcel storage time (sent by the player) in hours. After this time, the mail will be returned to the sender (during server restart). A value of "-1" means unlimited storage.
-
-"package_with_cod_expire_time_hours" (int) -
-
-The storage time of the cash on delivery parcel (sent by the player) in hours. After this time, the mail will be returned to the sender (during server restart). A value of "-1" means unlimited storage.
-
-"mail_sending_delay_seconds" (int) -
-
-Cooldown of player mail sending in seconds. This value can be overridden by the privilege system.
-
-"remittance_max_value" (long) -
-
-Maximum amount of money transfer per mail. This value can be overridden by the privilege system.
-
-"package_max_amount" (int) -
-
-The maximum number of items in a package for a player. When set to "-1", the maximum stack size of the item will be used. This value can be overridden by the privilege system.
-
-"package_with_cod_max_value" (long) -
-
-The maximum value of cash on delivery. This value can be overridden by the privilege system.
-
-"letter_postage_value" (long) -
-
-Postage for sending a letter. This value can be overridden by the privilege system.
-
-"remittance_postage_percent" (int) -
-
-Money transfer postage as a percentage of the transfer amount. This value can be overridden by the privilege system.
-
-"package_postage_value" (long) -
-
-Parcel sending postage. This value can be overridden by the privilege system.
-
-"package_with_cod_postage_percent" (int) -
-
-Commission on the sale of an item sent by cash on delivery as a percentage of the specified value. When sending a parcel by cash on delivery, the sender will be charged a postage for sending the parcel. This value can be overridden by the privilege system.
+   Percentage of the requested value of the item that will be charged by the system if the addressee pays for the package.
