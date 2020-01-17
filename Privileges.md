@@ -1,61 +1,20 @@
-The privilege system allows you to create groups of players with unique rights. Details about the privilege system are written [here](https://github.com/AustereTony-MCMods/Oxygen-Core/wiki/Privileges-System).
+# Oxygen: Mail Privileges
 
-**Privileges**
+Privilege System general information: [link](https://github.com/AustereTony-MCMods/Oxygen-Core/wiki/Privilege-System)
 
-mail:mailboxSize,
+Privileges added by Mail:
 
-mail:mailSendingDelaySeconds,
+ - "mail:mailboxSize" [id - 800, type - INT] - determines the size of the mailbox
+ - "mail:allowMailSending" [id - 801, type - INT] - the ability to send mail. By default, any player can send mail.
+ - "mail:mailSendingCooldownSeconds" [id - 802, type - INT] - cooldown for sending mail
+ 
+ - "mail:remittanceMaxValue" [id - 820, type - LONG] - maximum amount of money transfer
+ - "mail:packageMaxAmount" [id - 821, type - INT] - the maximum number of items in the package
+ - "mail:packageWithCODMaxValue" [id - 822, type - LONG] - the maximum amount for cash on delivery
+ 
+ - "mail:letterPostageValue" [id - 830, type - INT] - fee for sending a letter
+ - "mail:remittancePostagePercent" [id - 831, type - INT] - money transfer sending fee (percentage of the transfer amount)
+ - "mail:packagePostageValue" [id - 832, type - LONG] - fee for sending the package
+ - "mail:packageWithCODPostagePercent" [id - 833, type - INT] - commission for the sale of an item by cash on delivery (percentage of the price)
 
-mail:remittanceMaxValue,
-
-mail:packageMaxAmount,
-
-mail:packageWithCODMaxValue,
-
-mail:letterPostageValue,
-
-mail:remittancePostagePercent,
-
-mail:packagePostageValue,
-
-mail:packageWithCODPostagePercent
-
-_The type of value specified in brackets_
-
-**Description**
-
-"mail:mailboxSize" (int) -
-
-Mailbox size. The maximum number of letters that a player can receive from other players. System mail (returns, etc.) ignore this parameter, but increase the counter of incoming messages. 
-
-"mail:mailSendingDelaySeconds" (int) -
-
-Cooldown of player mail sending in seconds. 
-
-"mail:remittanceMaxValue" (long) -
-
-Maximum amount of money transfer per mail. 
-
-"mail:packageMaxAmount" (int) -
-
-The maximum number of items in a package for a player. When set to "-1", the maximum stack size of the item will be used. 
-
-"mail:packageWithCODMaxValue" (long) -
-
-The maximum value of cash on delivery. 
-
-"mail:letterPostageValue" (long) -
-
-Postage for sending a letter. 
-
-"mail:remittancePostagePercent" (int) -
-
-Money transfer postage as a percentage of the transfer amount. 
-
-"mail:packagePostageValue" (long) - 
-
-Parcel sending postage. 
-
-"mail:packageWithCODPostagePercent" (int) -
-
-Commission on the sale of an item sent by cash on delivery as a percentage of the specified value. When sending a parcel by cash on delivery, the sender will be charged a postage for sending the parcel. 
+Privilege values override the corresponding configuration settings.
