@@ -4,7 +4,7 @@ Module commands are registered as arguments to the Core commands: "/oxygenc", "/
 
 ### Server - Operators
 
-**Send a system mail:** "/oxygens mail -send 'target' 'mail type' 'subject' 'message' 'rgs...'"
+**Send a system mail:** "/oxygenop mail -send 'target' 'mail type' 'subject' 'message' 'rgs...'"
    
 As the receiver ("target") can be used the username, selector (only players, except @a), as well as "-all" (sending to ALL players who have ever logged on to the server) and "-all-online" (sending to all players online) pointers.
 
